@@ -1,5 +1,5 @@
 import {
-  Activity, AlertTriangle, BarChart3, Bell, Boxes, BrainCircuit, BookOpen, ClipboardList, Database,
+  Activity, AlertTriangle, BarChart3, Bell, Boxes, BookOpen, ClipboardList, Database,
   Droplets, FileText, Gauge, GitCompare, History, LayoutDashboard, Lightbulb, Map, Network, ScanSearch,
   SlidersHorizontal, Thermometer, Waves, type LucideIcon,
 } from "lucide-react";
@@ -29,7 +29,6 @@ export const NAV: NavSection[] = [
     items: [
       { title: "Risk prediction", url: "/predictions", icon: Gauge },
       { title: "STGNN model", url: "/stgnn", icon: Network },
-      { title: "Spatio-temporal transformer", url: "/transformer", icon: BrainCircuit },
       { title: "Explainable AI", url: "/explainable-ai", icon: ScanSearch },
       { title: "Model performance", url: "/model-performance", icon: BarChart3 },
     ],
